@@ -6,7 +6,7 @@ Currently building **[AgentDeck](https://github.com/sandeepsuri/agentdeck)** —
 
 ## Selected Work
 
-### [AgentDeck](https://github.com/sandeepsuri/agentdeck)
+### [AgentDeck](https://stackhand.netlify.app/)
 
 Local-first AI developer tooling for managing and coordinating Claude Code and Codex sessions across repositories.
 
