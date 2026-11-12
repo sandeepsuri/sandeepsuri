@@ -2,7 +2,7 @@
 
 Full-stack engineer building developer tools and product experiences with **TypeScript, React, Node.js, and AI**.
 
-Currently building **[AgentDeck](https://github.com/sandeepsuri/agentdeck)** — a local-first macOS control panel for coordinating Claude Code and Codex sessions across repositories.
+Currently building **[StackHand](https://stackhand.netlify.app/)** — a local-first macOS control panel for coordinating Claude Code and Codex sessions across repositories.
 
 ## Selected Work
 
