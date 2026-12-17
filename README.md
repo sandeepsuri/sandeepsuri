@@ -1,35 +1,31 @@
-<p align="center">
-  <img src="assets/sandeep.svg" width="100%" alt="Sandeep Suri, full-stack engineer in Toronto, Canada. I build developer tools and mobile apps.">
-</p>
+# Sandeep Suri
 
-<p align="center">
-  <a href="https://github.com/search?q=author%3Asandeepsuri&amp;type=commits"><img src="assets/activity.svg" width="100%" alt="View public commit history. GitHub activity, updated daily. Eight weeks of daily contributions and a rolling year of contributions, public commits and longest streak."></a>
-</p>
+Full-stack engineer building developer tools and product experiences with **TypeScript, React, Node.js, and AI**.
 
-<p align="center">
-  <a href="https://stackhand.netlify.app/"><img src="assets/stackhand.svg" width="32%" alt="Visit StackHand for Mac and iPhone"></a>
-  <a href="https://apps.apple.com/ca/app/bogeyboys/id6761443378"><img src="assets/bogeyboys.svg" width="32%" alt="Get BogeyBoys on the App Store"></a>
-  <a href="https://github.com/sandeepsuri/autoserve-app"><img src="assets/autoserve.svg" width="32%" alt="Explore the AutoServe repository"></a>
-</p>
+Currently building **[StackHand](https://stackhand.netlify.app/)** — a local-first macOS control panel for coordinating Claude Code and Codex sessions across repositories.
 
-## Selected projects
+## Selected Work
 
-### StackHand
+### [StackHand](https://stackhand.netlify.app/)
 
-I’m building StackHand to keep Claude Code and Codex sessions in one place across projects. Review pull requests on your Mac or approve a change from your iPhone.
+Local-first AI developer tooling for managing and coordinating Claude Code and Codex sessions across repositories.
 
-[Visit StackHand](https://stackhand.netlify.app/) · TypeScript, React, Swift, SQLite
+**TypeScript · React · Fastify · SQLite · Swift · WebSockets**
 
-### BogeyBoys
+### [Bogey Boys](https://apps.apple.com/ca/app/bogeyboys/id6761443378)
 
-Scan a scorecard after a round, see how it changes your handicap, and compare scores with friends. You can also track which clubs you used on each hole.
+Mobile golf platform for scoring, handicaps, player profiles, and social rounds.
 
-[App Store](https://apps.apple.com/ca/app/bogeyboys/id6761443378) · [Source code](https://github.com/sandeepsuri/golf-handicap-app-mobile) · React Native, Expo, Supabase
+**React Native · Expo · Supabase · RevenueCat · Firebase**
 
-### AutoServe
+## Engineering
 
-Drivers can save their vehicles, find local shops, and book service. Shop owners use the same app to manage their services and appointments.
+- **Frontend:** React · Next.js · React Native · TypeScript
+- **Backend:** Node.js · Express · Fastify
+- **Platforms:** iOS · Web · macOS
+- **Infrastructure:** GCP · Firebase · GitHub Actions
+- **Testing:** Jest · Vitest · Selenium · Appium
 
-[Source code](https://github.com/sandeepsuri/autoserve-app) · React Native, Expo Router, Supabase
+## Currently Interested In
 
-[All public repositories →](https://github.com/sandeepsuri?tab=repositories)
+AI developer tooling · agent orchestration · product engineering · mobile experiences · developer productivity
