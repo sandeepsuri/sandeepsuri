@@ -1,31 +1,36 @@
 # Sandeep Suri
 
-Full-stack engineer building developer tools and product experiences with **TypeScript, React, Node.js, and AI**.
+Full-stack engineer in Toronto. I build developer tools and the products around them — right now that's **[StackHand](https://stackhand.netlify.app/)**.
 
-Currently building **[StackHand](https://stackhand.netlify.app/)** — a local-first macOS control panel for coordinating Claude Code and Codex sessions across repositories.
+[LinkedIn](https://www.linkedin.com/in/sandeep-suri-0257a6143/) · [StackHand](https://stackhand.netlify.app/) · [Commit history](https://github.com/search?q=author%3Asandeepsuri&type=commits)
 
-## Selected Work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img width="100%" src="assets/activity-light.svg" alt="Contributions per week over the last four months">
+</picture>
 
-### [StackHand](https://stackhand.netlify.app/)
+## StackHand
 
-Local-first AI developer tooling for managing and coordinating Claude Code and Codex sessions across repositories.
+**Run Claude Code, Codex, and Antigravity side by side on your Mac — and pick up the same conversations on your iPhone.**
 
-**TypeScript · React · Fastify · SQLite · Swift · WebSockets**
+<a href="https://stackhand.netlify.app/"><img width="100%" src="assets/stackhand.png" alt="StackHand Plan Studio: a checkout-page plan shown as a visual map beside the chat, with the Live now sidebar listing work that needs a decision"></a>
 
-### [Bogey Boys](https://apps.apple.com/ca/app/bogeyboys/id6761443378)
+I built StackHand because I was running agents in several repos at once and kept losing track of which one was waiting on me. It's a local-first Mac app that puts every session in one place.
 
-Mobile golf platform for scoring, handicaps, player profiles, and social rounds.
+- **Live now** — the sidebar shows every running chat and flags the ones that need you: a question, a command to approve, or a plan to review.
+- **Plan Studio** — agents propose a plan as a visual map, steps, or Markdown. Pin notes to a step, then send it back or approve it.
+- **Inline approvals** — see the exact command before it runs. Allow once, allow for the chat, or deny. From your iPhone too.
+- **Review & merge** — GitHub issues and pull requests inside the app. Comment on diffs, request changes, merge.
+- **Workflows** — schedule recurring tasks, like a weekday summary of emails that still need a reply.
 
-**React Native · Expo · Supabase · RevenueCat · Firebase**
+TypeScript · React · Fastify · SQLite · Swift · WebSockets
 
-## Engineering
+**[stackhand.netlify.app →](https://stackhand.netlify.app/)** &nbsp; **[Download for Mac →](https://github.com/StackHandInc/stackhand-releases/releases)**
 
-- **Frontend:** React · Next.js · React Native · TypeScript
-- **Backend:** Node.js · Express · Fastify
-- **Platforms:** iOS · Web · macOS
-- **Infrastructure:** GCP · Firebase · GitHub Actions
-- **Testing:** Jest · Vitest · Selenium · Appium
+## Also shipped
 
-## Currently Interested In
+**[BogeyBoys](https://apps.apple.com/ca/app/bogeyboys/id6761443378)** — track your golf handicap and compare rounds with friends. iOS · React Native · Supabase
 
-AI developer tooling · agent orchestration · product engineering · mobile experiences · developer productivity
+## Tools I use
+
+TypeScript · React · Next.js · React Native · Node.js · Swift · GCP · Firebase · GitHub Actions
